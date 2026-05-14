@@ -37,12 +37,12 @@
 
 ###
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+<img align="right" height="200" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"  />
 
 ###
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=true&text=Hi,%20I'm%20Noha&fontSize=65&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&stroke=C2185B&strokeWidth=3&animation=fadeIn&desc=CS%20Student%20%E2%80%A2%20Cybersecurity%20Learner%20%E2%80%A2%20Building%20cool%20things%20%F0%9F%8C%B8&descSize=18&descAlign=50&descAlignY=60&color=FF6B9D"  />
 </div>
 
 ###
